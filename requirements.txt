@@ -8,3 +8,5 @@ python-dotenv>=1.1
 paddleocr
 paddlepaddle
 opencv-python
+langchain
+langchain-mistralai

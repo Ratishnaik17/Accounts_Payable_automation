@@ -10,6 +10,7 @@ urlpatterns = [
 
     path('api/', include('vendors.urls')),
     path('api/', include('invoices.urls')),
+    path('api/', include('invoice_1.urls')),
     path('api/', include('purchase_orders.urls')),
     path('api/', include('goods_receipts.urls')),
     path('api/', include('approvals.urls')),
